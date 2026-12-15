@@ -1,25 +1,35 @@
-<h1>
-    <a href="https://www.dio.me/">
-     <img align="center" width="40px" src="https://hermes.digitalinnovation.one/assets/diome/logo-minimized.png"></a>
-    <span>Construindo seu Portfólio Front-end do Zero</span>
-</h1>
+# 👋 Olá, eu sou a Ester!
 
-Repositório desenvolvido para fins didáticos, com a disponibilização de materiais de apoio para o lab **Construindo seu Portfólio Front-end do Zero** da [Digital Innovation One](https://www.dio.me/).
+## 🚀 Sobre mim
 
-[![Link do Lab](https://img.shields.io/badge/▶-000?style=for-the-badge&logo=movie&logoColor=E94D5F)](https://web.dio.me/lab/construindo-seu-portfolio-front-end-do-zero/learning/81cbe4c1-6e9e-4ce3-be7d-412aef4efb24) 
-[![Link do Lab](https://img.shields.io/badge/Acesse%20o%20Lab%20na%20Plataforma-E94D5F?style=for-the-badge)](https://web.dio.me/lab/construindo-seu-portfolio-front-end-do-zero/learning/81cbe4c1-6e9e-4ce3-be7d-412aef4efb24)
+Sou a **Ester** e estou iniciando minha jornada na área de **Desenvolvimento de Software**. Atualmente, trabalho com **Suporte de APIs**, adquirindo experiência em integrações, análise de problemas, suporte técnico e comunicação entre sistemas.
 
-## Objetivo
-Construir seu Primeiro Portfólio Front-end do Zero.
+Meu principal objetivo é me tornar uma **Desenvolvedora de Software**, aprimorando constantemente minhas habilidades técnicas e contribuindo para projetos que gerem impacto positivo.
 
-## Tecnologias
-[![JavaScript](https://img.shields.io/badge/JavaScript-000?style=for-the-badge&logo=javascript&logoColor=30A3DC)]()
-[![HTML5](https://img.shields.io/badge/HTML5-000?style=for-the-badge&logo=html5&logoColor=E94D5F)]() 
-[![CSS3](https://img.shields.io/badge/CSS3-000?style=for-the-badge&logo=css3&logoColor=30A3DC)]()
-[![Figma](https://img.shields.io/badge/Protótipo%20no%20Figma-000?style=for-the-badge&logo=figma&logoColor=E94D5F)](https://www.figma.com/file/NkndT2SbyHJZWLEsaM8Xn3/DIO-Lab-Portf%C3%B3lio)
+## 💻 Atualmente
 
-## Desafio: Portfólio Front-end
-Crie seu próprio portfólio front-end, atentando-se para que seja autêntico, visualmente atraente e responsivo. Sinta-se livre para utilizar as tecnologias que desejar e expressar sua personalidade e estilo através do design e dos elementos interativos do seu portfólio. Após concluir, você pode hospedá-lo em uma plataforma de sua escolha, como GitHub Pages, Netlify, Vercel, etc.
+- 📌 Atuando na área de Suporte de APIs
+- 📚 Aprendendo Desenvolvimento de Software
+- 🔄 Estudando Git e GitHub
+- 🌱 Buscando contribuir com projetos Open Source
 
-##
-<div align="center">Feito com 💙 por <a href="https://github.com/elidianaandrade">Eli</a>.</div>
+## 🎯 Objetivos
+
+- Evoluir como Desenvolvedora de Software
+- Participar de projetos colaborativos
+- Construir um portfólio sólido no GitHub
+- Compartilhar conhecimento com a comunidade de tecnologia
+
+## 🛠️ Tecnologias e Ferramentas
+
+- Git & GitHub
+- APIs REST
+- Integração de Sistemas
+- Banco de Dados
+- Desenvolvimento Web
+
+## 📫 Contato
+
+Estou sempre aberta a aprender, trocar experiências e colaborar em novos projetos.
+
+⭐ Obrigada por visitar meu perfil!
